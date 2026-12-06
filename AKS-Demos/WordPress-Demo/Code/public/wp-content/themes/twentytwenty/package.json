@@ -19,7 +19,7 @@
 	},
 	"devDependencies": {
 		"@wordpress/browserslist-config": "^2.6.0",
-		"@wordpress/scripts": "^5.0.0",
+		"@wordpress/scripts": "^37.3.0",
 		"autoprefixer": "^9.6.1",
 		"concurrently": "^5.2.0",
 		"postcss-cli": "^7.0.0",
